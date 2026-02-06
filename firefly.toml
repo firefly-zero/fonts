@@ -1,7 +1,7 @@
 author_id = "lux"
 app_id = "fonts"
 author_name = "Lux"
-app_name = "Fonts"
+app_name = "Fonts Demo"
 lang = "go"
 
 [files]
