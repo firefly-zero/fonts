@@ -1,5 +1,30 @@
-author_id = "gram"
+author_id = "lux"
 app_id = "fonts"
-author_name = "Gram"
+author_name = "Lux"
 app_name = "Fonts"
 lang = "go"
+
+[files]
+eg_10x20 = { path = "eg_10x20.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_10x20.fff" }
+eg_4x6 = { path = "eg_4x6.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_4x6.fff" }
+eg_5x7 = { path = "eg_5x7.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_5x7.fff" }
+eg_5x8 = { path = "eg_5x8.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_5x8.fff" }
+eg_6x10 = { path = "eg_6x10.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_6x10.fff" }
+eg_6x12 = { path = "eg_6x12.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_6x12.fff" }
+eg_6x13 = { path = "eg_6x13.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_6x13.fff" }
+eg_6x9 = { path = "eg_6x9.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_6x9.fff" }
+eg_7x13 = { path = "eg_7x13.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_7x13.fff" }
+eg_7x14 = { path = "eg_7x14.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_7x14.fff" }
+eg_8x13 = { path = "eg_8x13.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_8x13.fff" }
+eg_9x15 = { path = "eg_9x15.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_9x15.fff" }
+eg_9x18 = { path = "eg_9x18.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/eg_9x18.fff" }
+ibm437b_8x8 = { path = "ibm437b_8x8.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/ibm437b_8x8.fff" }
+ibm437r_8x8 = { path = "ibm437r_8x8.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/ibm437r_8x8.fff" }
+kenney_11x14 = { path = "kenney_11x14.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/kenney_11x14.fff" }
+kenney_16x16 = { path = "kenney_16x16.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/kenney_16x16.fff" }
+mem_4x4 = { path = "mem_4x4.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/mem_4x4.fff" }
+mem_4x5 = { path = "mem_4x5.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/mem_4x5.fff" }
+mem_5x5 = { path = "mem_5x5.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/mem_5x5.fff" }
+pico8_4x6 = { path = "pico8_4x6.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/pico8_4x6.fff" }
+profont_5x10 = { path = "profont_5x10.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/profont_5x10.fff" }
+sixel_1x6 = { path = "sixel_1x6.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/sixel_1x6.fff" }
