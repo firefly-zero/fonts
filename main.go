@@ -64,8 +64,11 @@ constraints of the time sparkled.
 
 // App state.
 var (
-	index  int
-	oldPad firefly.DPad4
+	index   int
+	oldPad  firefly.DPad4
+	oldBtns firefly.Buttons
+	bg      firefly.Color = firefly.ColorWhite
+	fg      firefly.Color = firefly.ColorBlack
 )
 
 func init() {
@@ -81,6 +84,11 @@ func boot() {
 }
 
 func update() {
+	handlePad()
+	handleButtons()
+}
+
+func handlePad() {
 	pad, _ := firefly.ReadPad(firefly.Combined)
 	dpad := pad.DPad4()
 	pressed := dpad.JustPressed(oldPad)
@@ -99,21 +107,59 @@ func update() {
 	oldPad = dpad
 }
 
+func handleButtons() {
+	btns := firefly.ReadButtons(firefly.Combined)
+	pressed := btns.JustPressed(oldBtns)
+	if pressed.S {
+		fg++
+		if fg == bg {
+			fg++
+		}
+	}
+	if pressed.N {
+		fg--
+		if fg == bg {
+			fg--
+		}
+	}
+	if pressed.W {
+		bg--
+		if fg == bg {
+			bg--
+		}
+	}
+	if pressed.E {
+		bg++
+		if fg == bg {
+			bg++
+		}
+	}
+	wrapColors()
+	oldBtns = btns
+}
+
+func wrapColors() {
+	if fg > 100 || fg == 0 {
+		fg = 15
+	}
+	if fg > 15 {
+		fg = 1
+	}
+	if bg > 100 || bg == 0 {
+		bg = 15
+	}
+	if bg > 15 {
+		bg = 1
+	}
+}
+
 func render() {
 	const margin = 4
 
-	firefly.ClearScreen(firefly.ColorWhite)
+	firefly.ClearScreen(bg)
 	font := fonts[index]
 	// w := font.file.CharWidth()
 	h := font.file.CharHeight()
-	font.file.Draw(
-		font.name,
-		firefly.P(margin, h+margin),
-		firefly.ColorBlack,
-	)
-	font.file.Draw(
-		sample,
-		firefly.P(margin, h+margin),
-		firefly.ColorBlack,
-	)
+	font.file.Draw(font.name, firefly.P(margin, h+margin), fg)
+	font.file.Draw(sample, firefly.P(margin, h+margin), fg)
 }
