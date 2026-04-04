@@ -158,7 +158,6 @@ func render() {
 
 	firefly.ClearScreen(bg)
 	font := fonts[index]
-	// w := font.file.CharWidth()
 	h := font.file.CharHeight()
 	font.file.Draw(font.name, firefly.P(margin, h+margin), fg)
 	font.file.Draw(sample, firefly.P(margin, h+margin), fg)
