@@ -26,5 +26,5 @@ mem_4x4 = { path = "mem_4x4.fff", url = "https://fonts.fireflyzero.com/fonts/asc
 mem_4x5 = { path = "mem_4x5.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/mem_4x5.fff" }
 mem_5x5 = { path = "mem_5x5.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/mem_5x5.fff" }
 pico8_4x6 = { path = "pico8_4x6.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/pico8_4x6.fff" }
-profont_5x10 = { path = "profont_5x10.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/profont_5x10.fff" }
+profont_5x9 = { path = "profont_5x9.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/profont_5x9.fff" }
 sixel_1x6 = { path = "sixel_1x6.fff", url = "https://fonts.fireflyzero.com/fonts/ascii/sixel_1x6.fff" }
